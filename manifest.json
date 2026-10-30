@@ -1,0 +1,22 @@
+{
+  "name": "Salon & Spa Lis",
+  "short_name": "Salon",
+  "description": "Uñas y belleza - Tu espacio de cuidado personal",
+  "start_url": "/salon-spa-lis/",
+  "scope": "/salon-spa-lis/",
+  "display": "standalone",
+  "background_color": "#ec4899",
+  "theme_color": "#ec4899",
+  "icons": [
+    {
+      "src": "/salon-spa-lis/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/salon-spa-lis/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
